@@ -15,7 +15,7 @@ const MAIN_FUNCTIONS = [
   'mainEditFeature', // 13
   'mainEditFeatureClustered', // 14
 ];
-const EXECUTE_MAIN = MAIN_FUNCTIONS[14]; // Change this to run a different example
+const EXECUTE_MAIN = MAIN_FUNCTIONS[8]; // Change this to run a different example
 
 const MAP_DESCRIPTIONS = {
   largeMap: {
